@@ -1,0 +1,51 @@
+body {
+    background-color: black;
+    color:rgb(255, 255, 255);
+   
+
+}
+/*nome da cor*/
+h1 {
+    color: red;
+    /* codigo rex */
+    color: #ff5733;
+
+    /* rgba é uma variação do rgb que tem um quarto valor que define a opacidade da cor */
+    color: rgb(255, 87, 51 );
+    
+}
+p {
+ 
+    font-family: "Pacifico", cursive;
+    font-size: 2em;
+    /* um em (1em) é equivalente a 16pixels */
+
+/* 
+    font-size:x%;
+    a porcentagem é o qual maiior é do original
+
+
+    font-size: 5vw;
+    5 porcento da largura da tela  faz com que o tamanho do texto se ajuste com o tamanho da tela */
+}
+
+h2 {
+    
+    color: aqua;
+
+}
+
+span {
+    color: red;
+    font-size: 40px;
+    /* muda a grossura do que é escrito(negrito) */
+    font-weight: 900;
+
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+/*Seletor {
+    propriedade(ex: backgrouncolor) : valor(ex:black)
+}
